@@ -11,8 +11,8 @@ Student coursework for **CST 237, Computer Architecture**, CSUMB, **Fall 2020**.
 | `mips/` | MIPS assembly (`.asm`): in-class notes (`functions.asm`), labs (`lab4.asm`, `lab6.asm`, `arrays_*_lab5.asm`), homework (`hw7ex1.asm`, `hw7ex2.asm`, `hw8`, `hw9*`, `factorialTest`), `practiceProblems/`, and group-project programs (`groupProject.asm` and the final group program). Some files have no `.asm` extension. |
 | `FinalPart2/` | Final-exam part 2, problems 1 to 3 (even/odd check, a 10-number array program, and triangle/square perimeter and area). `mips1.asm` is a copy of problem 1, and `problem2_dilbeck_final` (no extension) is an empty file. |
 | `lab6_tempConverter.asm` | A Fahrenheit-to-Celsius converter at the repo root (a variant of `mips/lab6.asm`). |
-| `labzips/` | A zip of the nand2tetris project 1 logic-gate files (`.hdl`), submitted as a group lab. Third-party-style course material; marked vendored. |
-| `nand2tetris/` | A git submodule-style pointer recorded in the repo with no `.gitmodules` file, so it checks out as an empty directory. Nothing usable is here. |
+| `labzips/` | A zip of the nand2tetris project 1 logic-gate files (`.hdl`), submitted as a group lab. Course lab files; marked vendored. |
+| `nand2tetris/` | Recorded in git as a submodule entry (a commit pointer) but with no `.gitmodules` file, so it checks out as an empty directory. No nand2tetris files are in this repo. |
 | `Mars4_5.jar` | The MARS 4.5 MIPS simulator, a third-party tool (not my code), included for convenience. Marked vendored. |
 | `exprpep.PNG` | A screenshot; its content is not described anywhere in the repo. |
 
